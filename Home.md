@@ -7,14 +7,15 @@
 1. 거품정렬 (Bubble Sort): 서로 인접한 두개의 아이템을 비교해서 앞의 아이템이 더 크면 자리를 바꿔주는 정렬.
                              Performance: O(n^2)
                              <pre><code>for(int i=0;i<N-1;i++){
-                               for(int j=0;j<N-1;j++){
-                                if(A[j] > A[j+1]){
-                                 temp = A[j];
-                                 A[j] = A[j+1];
-                                 A[j+1] = A[j];
-                                }
-                                else{
-                                 break;
-                                }
-                               }
-                              }</code></pre>
+        for(int j=0;j<N-1;j++){
+            if(A[j] > A[j+1]){
+                temp = A[j];
+                A[j] = A[j+1];
+                A[j+1] = A[j];
+                swap++;
+            }
+            else{
+                break;
+            }
+        }
+    }</code></pre>
