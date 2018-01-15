@@ -11,7 +11,7 @@
                          Performance: O(N^2)
 
 3. 삽입정렬 (Insertion Sort): <p>정렬된 리스트에 아이템을 비교하면서 적당한 자리에 삽입을 하는 정렬.</p>
-                         Performance: 
+                         Performance: O(N^2) 
 
 3. 병합정렬 (Merge Sort): <p>- 하나의 원소가 남을때까지 리스트를 절반씩 나눈다. (Performance: O(logN)) </p>
                         <p>- 2개의 리스트를 차례대로 비교를 하고 정렬하면서 두개의 리스트를 병합한다. (Performance: O(N) </p>
